@@ -22,7 +22,8 @@ Portal temático acadêmico sobre filmes e séries, desenvolvido exclusivamente 
 6. Teste todas as páginas e imagens no endereço publicado.
 
 ## Identificação
-Antes de publicar, substitua `[NOME DO ALUNO]`, `[NOME COMPLETO]` e `[NOME DO PROFESSOR]` pelos dados corretos.
+Aluno: José Anderson Alves da Silva
+Professor: Ely
 
 ## Uso de IA
 A IA auxiliou na organização das páginas, elaboração de textos ilustrativos, criação da estrutura HTML e sugestões de estilo CSS. O aluno deve revisar, testar e adaptar o projeto antes da entrega.
