@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+body { background-color: #eaf2f5; color: #173042; font-family: Montserrat, Arial, sans-serif; }
+header { background: linear-gradient(120deg,#064663,#0b7892); }
+nav { background-color: #0b536b; }
+nav a:hover { background-color: #f2c14e; color: #123; }
+h1,h2,h3 { color: #07536a; font-family: Georgia, serif; }
+.destaque { background-color: #d4e8ee; border-left-color: #0b7892; }
+.hero { background: linear-gradient(120deg,#cde5eb,#f4fbfc); }
+.card { border-radius: 0; border-color: #a8cbd4; }
+th { background: #07536a; }
+footer { background: #064663; }

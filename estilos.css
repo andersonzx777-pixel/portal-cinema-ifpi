@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap');
+body { margin: 0; color: #202536; background-color: #f5f3ef; font-family: 'DM Sans', Arial, sans-serif; font-size: 16px; line-height: 1.7; }
+header { color: white; background: linear-gradient(120deg, #111827, #35445f); padding: 28px 6%; background-image: linear-gradient(rgba(15,23,42,.84),rgba(15,23,42,.9)), url('imagens/serie3.jpg'); background-repeat: no-repeat; background-position: center; background-attachment: fixed; background-size: cover; }
+.marca { font-family: 'Playfair Display', Georgia, serif; font-size: 2.1rem; letter-spacing: 1px; margin: 0; }
+.submarca { color: #d8c9a7; margin: 0; letter-spacing: 3px; font-style: italic; text-transform: uppercase; font-size: .75rem; }
+nav { background-color: #202b40; padding: 12px 6%; }
+nav a { color: #fff; text-decoration: none; display: inline-block; padding: 7px 13px; margin-right: 5px; border-radius: 4px; font-weight: 700; }
+nav a:link { color: #fff; } nav a:visited { color: #e6d7bd; } nav a:focus { outline: 2px solid #e6c98b; } nav a:hover { background-color: #d5a85b; color: #172033; } nav a:active { background-color: #fff; color: #172033; }
+main { width: 88%; max-width: 1120px; margin: 34px auto; }
+h1,h2,h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.25; color: #182238; }
+h1 { font-size: 2.3rem; } h2 { font-size: 1.65rem; margin-top: 34px; } h3 { font-size: 1.2rem; }
+p { margin: 12px 0; } .destaque { background-color: #e9e2d5; border-left: 5px solid #bd914b; padding: 20px 24px; margin: 22px 0; }
+.hero { padding: 35px; background: linear-gradient(120deg,#e8dfd0,#f8f6f1); border-radius: 10px; }
+.card { display: inline-block; vertical-align: top; width: 30%; min-width: 220px; margin: 1%; padding: 12px; background: #fff; border: 1px solid #e5e0d7; border-radius: 8px; }
+.card img { width: 100%; height: 290px; object-fit: cover; border-radius: 5px; }
+.galeria img { width: 18%; min-width: 130px; height: 190px; object-fit: cover; margin: 1%; border: 4px solid white; }
+a { color: #8a5b18; } a:hover { color: #bd7e21; } .botao { display: inline-block; background: #bd914b; color: #172033; padding: 9px 16px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+ul,ol { padding-left: 28px; } li { margin: 5px 0; } .duas-colunas { display: inline-block; vertical-align: top; width: 47%; margin-right: 2%; }
+table { width: 100%; margin: 18px 0 28px; border: 1px solid #9b9b9b; border-collapse: collapse; background: white; } th,td { border: 1px solid #b8b8b8; padding: 10px; text-align: left; vertical-align: middle; } th { background: #26344d; color: white; } tr:nth-child(even) { background: #f0ece5; } tr:nth-child(odd) { background: #fff; }
+.tabela-separada { border-collapse: separate; border-spacing: 4px; } .tabela-separada td { border: 1px solid #c8b99e; }
+footer { background: #202b40; color: #f7f2e9; padding: 24px 6%; text-align: center; margin-top: 50px; } footer a { color: #e6c98b; }
+.voltar { display: inline-block; margin-top: 25px; } .pequeno { font-size: .9rem; color: #596174; } .selo { color: #8a5b18; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; font-size: .75rem; }
+/* Identificadores e estilos de listas solicitados no trabalho */
+#topo { scroll-behavior: auto; }
+ul { list-style-type: square; }
+.destaque ul { list-style-image: url('imagens/favicon.svg'); }
